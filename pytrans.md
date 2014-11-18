@@ -47,11 +47,11 @@ There are some other options available:
 ![](https://github.com/aleatorius/roms_mypytools/blob/master/pytrans1.png)
 
 `--extras yes`
-![pytrans](/pytrans2.png)
+![pytrans](https://github.com/aleatorius/roms_mypytools/blob/master/pytrans2.png)
 
 
 `--interpolate yes`
-![pytrans](pytrans3.png)
+![pytrans](https://github.com/aleatorius/roms_mypytools/blob/master/pytrans3.png)
 
 `--contourf yes`
-![pytrans](pytrans4.png)
+![pytrans](https://github.com/aleatorius/roms_mypytools/blob/master/pytrans4.png)
