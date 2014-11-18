@@ -38,7 +38,7 @@ python ~/pytools_git/pyview -i archive_2005_rename/ocean_avg_0013_2005_05_26.nc 
 ### Sample outputs:
 
 `--vert 0`
-![pyview](pyview1.png)
+![pyview](https://github.com/aleatorius/roms_mypytools/blob/master/pyview1.png)
 
 `--vert 30`
-![pyview](pyview2.png)
+![pyview](https://github.com/aleatorius/roms_mypytools/blob/master/pyview2.png)
