@@ -44,7 +44,7 @@ There are some other options available:
 
 ### Sample outputs:
 
-![pytrans](pytrans1.png)
+![pytrans](https://source.uit.no/mitya/pytools_git/wikis/pytrans1.png)
 
 `--extras yes`
 ![pytrans](pytrans2.png)
