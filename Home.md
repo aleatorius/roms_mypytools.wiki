@@ -23,8 +23,6 @@ This wiki contains descriptions of tools listed in this [repository](https://sou
 
 * [scpfiles.sh and rename.sh: mass action on netcdfs](scpfiles)
 
-* [stations: from excel to ROMS input](stations)
-
 #### Troubleshooting and recipes:
 
 * [monthly climatology from ROMS results](clim_from_roms)
