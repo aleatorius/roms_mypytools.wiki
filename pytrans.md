@@ -47,7 +47,7 @@ There are some other options available:
 ![](https://github.com/aleatorius/roms_mypytools/blob/master/pytrans1.png)
 
 `--extras yes`
-![pytrans](pytrans2.png)
+![pytrans](./pytrans2.png)
 
 
 `--interpolate yes`
