@@ -6,6 +6,8 @@ This wiki contains descriptions of tools listed in this [repository](https://sou
 
 * [graphically interactive polygon zoom tool](https://github.com/aleatorius/roms_mypytools/blob/master/polygon_zoom.markdown)
 
+* [graphically interactive line zoom tool](https://github.com/aleatorius/roms_mypytools/blob/master/line_zoom.markdown)
+
 * [animation: snapshots and merging](animation)
 
 * [ice volume dynamics](ice_volume)
