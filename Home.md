@@ -12,7 +12,7 @@ This wiki contains descriptions of tools listed in this [repository](https://sou
 
 * [ice volume dynamics](ice_volume)
 
-* [2d s-horizontal mesh graphics viewer](pyview)
+* [2d s-horizontal mesh graphics viewer - command line and GUI scripts](https://github.com/aleatorius/roms_mypytools/blob/master/pyview.markdown)
 
 * [diffing two files or records s-horizontally](pydiff)
 
