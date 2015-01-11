@@ -2,7 +2,7 @@ This wiki contains descriptions of tools listed in this [repository](https://sou
 
 #### Tools:
 
-* [graphically interactive and command line transects viewers](pytrans)
+* [graphically interactive and command line transects viewers](pytrans.markdown)
 
 * [graphically interactive polygon zoom tool and rangefinder](https://github.com/aleatorius/roms_mypytools/blob/master/polygon_zoom.markdown)
 
