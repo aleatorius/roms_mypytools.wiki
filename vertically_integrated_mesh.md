@@ -29,6 +29,6 @@ python biomass_graph.py -i _massq.txt
 Sample outputs:
 
 
-![meshplot](https://github.com/aleatorius/roms_mypytools/blob/master/pyint_op.png)
+![meshplot](https://github.com/aleatorius/roms_mypytools/blob/master/wiki/pyint_op.png)
 
-![time_series](https://github.com/aleatorius/roms_mypytools/blob/master/biomass_pzd.png)
+![time_series](https://github.com/aleatorius/roms_mypytools/blob/master/wiki/biomass_pzd.png)
