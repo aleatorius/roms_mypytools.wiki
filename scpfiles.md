@@ -1,44 +1,21 @@
 Files:
-* [rec_grep](https://source.uit.no/mitya/pytools_git/blob/master/rec_grep)
-* [grepslice](https://source.uit.no/mitya/pytools_git/blob/master/grepslice.py)
-  * it depends on `NCO` tool: `ncks -d`
+
+* [scpfiles.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/scpfiles.sh)
+ * depends on [ncdate_re.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ncdate_re.py)
+* [rename.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/rename.sh)
+ * depends on [ncdate_re.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ncdate_re.py)
 
 Usage:
 
-* rec_grep:
+```
+mitya@service1:/work/mitya/run/arctic20_test> nohup ./scpfiles.sh ocean_avg* > out &
+```
+It moves files from one account or server to another one, renaming it by appending the last time record to the file name:
 
 ```
-mitya@stallo-2 ROMS_data]$ python ~/pytools_git/rec_grep /global/work/mitya/ROMS_data/ERA_20km/AN_1993-2010_unlim.nc -t time -f d -dt 1995-03-12 00:00:00
-you want to grep 1995-03-12 00:00:00
-
- In the file /global/work/mitya/ROMS_data/ERA_20km/AN_1993-2010_unlim.nc
-variable time exists
-(5861,)
-a time record for the date_time  1995-03-12 00:00:00  exists
-the record number is  3201
+ocean_avg_0601.nc -> ocean_avg_0601_2009_12_29.nc
 ```
+ 
+If copying is successful - files are removed from the origin (one can modify this option of course), if not - they stay. Also it checks whether the destination file exists or not. If not - it does not overwrite it and does nothing to original file. 
 
-* grepslice:
-
-```
-[mitya@stallo-2 ROMS_data]$ python ~/pytools_git/grepslice.py -o out.nc -i /global/work/mitya/ROMS_data/ERA_20km/AN_1993-2010_unlim.nc -t time -f d -d 1995_03_12 
-you want to grep 1995-03-12
-
- In the file /global/work/mitya/ROMS_data/ERA_20km/AN_1993-2010_unlim.nc
-variable time exists
-(5861,)
-3200
-```
-It creates output file: `out.nc_1995_03_12.nc`
-
-```
-[mitya@stallo-2 ROMS_data]$ ncdate out.nc_1995_03_12.nc --time time
-out.nc_1995_03_12.nc
-time
-1 9201 9201
-
-[mitya@stallo-2 ROMS_data]$ date_time.py d 9201
-with respect to a reference date    1970-01-01 
-the provided date is:               1995-03-12
-
-```
+Pathes should be modified in the script, no arguments are provided currently.
