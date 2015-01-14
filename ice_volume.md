@@ -1,9 +1,9 @@
 ### Ice volume time series
 
 Files:
-* [ice_volume.py](https://source.uit.no/mitya/pytools_git/blob/master/ice_volume.py)
-* [shice_vol.sh](https://source.uit.no/mitya/pytools_git/blob/master/shice_vol.sh)
-* [ice_graph_bench.py](https://source.uit.no/mitya/pytools_git/blob/master/ice_graph_bench.py)
+* [ice_volume.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ice_volume.py)
+* [shice_vol.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/shice_vol.sh)
+* [ice_graph_bench.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ice_graph_bench.py)
 
  
 Usage:
@@ -13,7 +13,7 @@ Usage:
 It computes volumes for all time-records that are present in a file and adds data to icevol.txt, not overwriting it (if it doesn’t exist – it will be created).
  
 A shell script, which iterates through the specified files and applies the above python script to them:
-[shice_vol.sh](https://source.uit.no/mitya/pytools_git/blob/master/shice_vol.sh)
+[shice_vol.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/shice_vol.sh)
 
 Usage:
 ```
@@ -25,7 +25,7 @@ if foo="$(python ice_volume.py -o ice_txt.txt -i $file)"; then
 ```
  
 To visualize the resulting time series you can use this script (not very general)
-[ice_graph_bench.py](https://source.uit.no/mitya/pytools_git/blob/master/ice_graph_bench.py)
+[ice_graph_bench.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ice_graph_bench.py)
 
 Usage:
 ```
