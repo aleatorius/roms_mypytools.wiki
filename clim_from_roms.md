@@ -1,7 +1,7 @@
 Files:
-* [list_date.sh](https://source.uit.no/mitya/pytools_git/blob/master/list_date.sh)
-* [ncdate_full](https://source.uit.no/mitya/pytools_git/blob/master/ncdate_full)
-* [read_list.sh](https://source.uit.no/mitya/pytools_git/blob/master/read_list.sh)
+* [list_date.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/list_date.sh)
+* [ncdate_full]https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ncdate_full)
+* [read_list.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/read_list.sh)
 
 Instruction:
 
@@ -9,7 +9,7 @@ Instruction:
 /global/work/mitya/yoshie
 /global/work/mitya/yoshie/list_date.sh
 ```
-[list_date.sh](https://source.uit.no/mitya/pytools_git/blob/master/list_date.sh) generates txt file 'outlist' - which contains dates, files and record numbers, e.g.:
+[list_date.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/list_date.sh) generates txt file 'outlist' - which contains dates, files and record numbers, e.g.:
 ```
 1993 07 17 1 /global/work/apn/Arctic-4km_results/1993_2010_jens/ocean_avg_0001_1993_07_26.nc
 1993 07 18 2 /global/work/apn/Arctic-4km_results/1993_2010_jens/ocean_avg_0001_1993_07_26.nc
@@ -31,9 +31,9 @@ Instruction:
 1993 08 03 8 /global/work/apn/Arctic-4km_results/1993_2010_jens/ocean_avg_0002_1993_08_05.nc
 
 ```
-It depends on: [ncdate_full](https://source.uit.no/mitya/pytools_git/blob/master/ncdate_full)
+It depends on: [ncdate_full](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ncdate_full)
 
-[read_list.sh](https://source.uit.no/mitya/pytools_git/blob/master/read_list.sh) 
+[read_list.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/read_list.sh) 
 reads outlist and generates data for specified years and months. There are tmp files for a control:
 
 out_"month"_"year" lists all the files for a specified month and year, together with records range:
