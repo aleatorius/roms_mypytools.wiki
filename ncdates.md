@@ -1,13 +1,13 @@
 Files:
-* [ncdate](https://source.uit.no/mitya/pytools_git/blob/master/ncdate)
+* [ncdate](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ncdate)
 
-* [date_time_any.py](https://source.uit.no/mitya/pytools_git/blob/master/date_time_any.py)
+* [date_time_any.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/date_time_any.py)
 
-* [date_time.py](https://source.uit.no/mitya/pytools_git/blob/master/date_time.py)
+* [date_time.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/date_time.py)
 
-* [ncdate_full](https://source.uit.no/mitya/pytools_git/blob/master/ncdate_full)
+* [ncdate_full](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ncdate_full)
 
-* [ncdate_re.py](https://source.uit.no/mitya/pytools_git/blob/master/ncdate_re.py)
+* [ncdate_re.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ncdate_re.py)
 
 
 
@@ -28,7 +28,7 @@ by default time records are "ocean_time", but it is possible to change it:
 ncdate AN_2007_unlim.nc --time time
 ```
 * ncdate_re
- * made from ncdate for [scpfiles.sh](https://source.uit.no/mitya/pytools_git/blob/master/scpfiles.sh) and [rename.sh](https://source.uit.no/mitya/pytools_git/blob/master/rename.sh)
+ * made from ncdate for [scpfiles.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/scpfiles.sh) and [rename.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/rename.sh)
 
 ```
 [mitya@stallo-2 1993_2010_jens]$ python ~/pytools_git/ncdate_re.py ocean_avg_0102_1996_05_01.nc 
