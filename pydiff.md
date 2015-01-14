@@ -3,7 +3,7 @@ Diff utility:
 
 File:
 
-* [pydiff](https://source.uit.no/mitya/pytools_git/blob/master/pydiff)
+* [pydiff](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/pydiff)
 
 Usage:
 
