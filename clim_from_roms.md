@@ -1,6 +1,6 @@
 Files:
 * [list_date.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/list_date.sh)
-* [ncdate_full]https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ncdate_full)
+* [ncdate_full](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/ncdate_full)
 * [read_list.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/read_list.sh)
 
 Instruction:
