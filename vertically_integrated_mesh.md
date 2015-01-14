@@ -1,9 +1,9 @@
 Still in a process of development.
 
 Files:
-* [pyint_op.py](https://source.uit.no/mitya/pytools_git/blob/master/pyint_op.py)
-* [biomass_q.sh](https://source.uit.no/mitya/pytools_git/blob/master/biomass_q.sh)
-* [biomass_graph.py](https://source.uit.no/mitya/pytools_git/blob/master/biomass_graph.py)
+* [pyint_op.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/pyint_op.py)
+* [biomass_q.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/biomass_q.sh)
+* [biomass_graph.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/biomass_graph.py)
 
 Usage:
 
