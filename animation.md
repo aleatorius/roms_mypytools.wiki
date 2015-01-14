@@ -1,13 +1,13 @@
 Files:
 
-* [pymframesperfile.py](https://source.uit.no/mitya/pytools_git/blob/master/pymframesperfile.py)
-* [shframes_ice.sh](https://source.uit.no/mitya/pytools_git/blob/master/shframes_ice.sh)
+* [pymframesperfile.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/pymframesperfile.py)
+* [shframes_ice.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/shframes_ice.sh)
 
 
 ### Snapshots
 The python script which extracts all the snapshots of desired variable: 
 
-* [pymframesperfile.py](https://source.uit.no/mitya/pytools_git/blob/master/pymframesperfile.py)
+* [pymframesperfile.py](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/pymframesperfile.py)
 
 Usage: 
 
@@ -42,7 +42,7 @@ Output directory  - named  'frame' (if it doesn’t exist – it will be created
  
 The shell script, which iterates through the specified files:
 
-* [shframes_ice.sh](https://source.uit.no/mitya/pytools_git/blob/master/shframes_ice.sh)
+* [shframes_ice.sh](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/shframes_ice.sh)
 
 Usage:
 ```
