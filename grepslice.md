@@ -1,6 +1,6 @@
 Files:
-* [rec_grep](https://source.uit.no/mitya/pytools_git/blob/master/rec_grep)
-* [grepslice](https://source.uit.no/mitya/pytools_git/blob/master/grepslice.py)
+* [rec_grep](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/rec_grep)
+* [grepslice](https://github.com/aleatorius/roms_mypytools/blob/master/pytools_git/grepslice.py)
   * it depends on `NCO` tool: `ncks -d`
 
 Usage:
