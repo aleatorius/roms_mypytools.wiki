@@ -35,7 +35,7 @@ ncdate AN_2007_unlim.nc --time time
 830131200 830908800 1996_05_01
 ```
 * ncdate_full
- * made from ncdate for [list_date.sh](https://source.uit.no/mitya/pytools_git/wikis/clim_from_roms)
+ * made from ncdate for [list_date.sh](https://github.com/aleatorius/roms_mypytools/wiki/clim_from_roms)
 
 ```
 [mitya@stallo-2 1993_2010_jens]$ python ~/pytools_git/ncdate_full ocean_avg_0102_1996_05_01.nc 
